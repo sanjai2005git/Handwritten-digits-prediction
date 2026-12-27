@@ -58,8 +58,8 @@ Day5/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-folder>/Day5
+git clone https://github.com/sanjai2005git/Handwritten-digits-prediction.git
+
 ```
 
 ### 2. Install dependencies
